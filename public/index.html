@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LLC Elevate</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell">
+      <a class="brand" href="#/departments"><span class="brand-mark"><span>LE</span></span><span>LLC ELEVATE</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#/departments">Departments</a>
+        <a href="#/department/photography">Photography</a>
+        <a href="#/admin">Admin</a>
+      </nav>
+      <div class="actions"><button id="themeButton" class="icon-btn" aria-label="Toggle theme">☀</button><button id="authButton" class="pill primary">Sign in</button></div>
+    </div>
+  </header>
+  <main id="app"></main>
+  <div id="authModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal"><h2 id="authTitle">Sign in</h2><form id="authForm">
+      <label class="field">Email<input id="authEmail" type="email" required></label>
+      <label class="field">Password<input id="authPassword" type="password" minlength="6" required></label>
+      <div class="composer-row"><button type="button" id="authClose" class="btn">Cancel</button><button type="submit" class="btn primary">Continue</button></div><p id="authStatus" class="muted"></p>
+    </form></div>
+  </div>
+  <div id="cmsModal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal"><h2>Headless CMS</h2><p>Edit page text and content below. Image fields accept a URL or upload a compressed image into Firestore.</p>
+      <textarea id="cmsJson" class="cms-json"></textarea><div class="field"><label>Upload/compress image<input id="cmsImage" type="file" accept="image/*"></label></div>
+      <div class="composer-row"><button id="cmsClose" class="btn">Cancel</button><button id="cmsSave" class="btn primary">Save CMS</button></div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore-compat.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

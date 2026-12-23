@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function approvedAdmin() {
+      return request.auth != null
+        && request.auth.token.email == 'gscllc95@gmail.com';
+    }
+
+    match /posts/{postId} {
+      allow read: if true;
+      allow create, update, delete: if approvedAdmin();
+    }
+
+    match /cms/{document=**} {
+      allow read: if true;
+      allow create, update, delete: if approvedAdmin();
+    }
+  }
+}
