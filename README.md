@@ -15,20 +15,16 @@ Firebase Hosting SPA for the LLC ELEVATE department website.
 3. Run `firebase use llc-elevate`
 4. Serve locally: `firebase serve --only hosting`
 
-## Firebase
+## Design
 
-The public department directory and department detail views are a single-page app in `public/`.
-Posts and CMS content are stored in Firestore. The approved initial administrator is
-`gscllc95@gmail.com`; the email allowlist is enforced in `firestore.rules`.
+The deployed pages are the Stitch reference implementations for the All Departments,
+Department Detail, and Department Admin screens. Department Detail is a reusable
+template driven by URL hash routes.
 
-Firebase Authentication must have Email/Password enabled in
-Authentication > Sign-in method. The initial admin account must be created in Firebase
-Authentication before signing in. Sign-up is not exposed by the app, and non-admin users
-do not receive CMS or post-write capabilities.
+## Authentication status
 
-Firebase Storage was not enabled/billing was not requested. The CMS image editor
-compresses uploaded images client-side and stores them in Firestore. Keep compressed
-images small enough for Firestore document limits.
+Authentication is intentionally not part of the current design pass. The Firebase
+Authentication setup and account wiring are deferred until explicitly requested.
 
 ## Deployment
 

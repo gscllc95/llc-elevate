@@ -13,13 +13,34 @@
       "**/node_modules/**"
     ],
     "rewrites": [
-      { "source": "/department.html", "destination": "/department.html" },
-      { "source": "/department/**", "destination": "/department.html" },
-      { "source": "/admin", "destination": "/admin.html" },
-      { "source": "/admin.html", "destination": "/admin.html" },
-      { "source": "/daily-tips.html", "destination": "/daily-tips.html" },
-      { "source": "/assignments.html", "destination": "/assignments.html" },
-      { "source": "**", "destination": "/index.html" }
+      {
+        "source": "/department.html",
+        "destination": "/department.html"
+      },
+      {
+        "source": "/department/**",
+        "destination": "/department.html"
+      },
+      {
+        "source": "/admin",
+        "destination": "/admin.html"
+      },
+      {
+        "source": "/admin.html",
+        "destination": "/admin.html"
+      },
+      {
+        "source": "/daily-tips.html",
+        "destination": "/daily-tips.html"
+      },
+      {
+        "source": "/assignments.html",
+        "destination": "/assignments.html"
+      },
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
     ]
   },
   "auth": {
