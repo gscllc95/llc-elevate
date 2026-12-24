@@ -21,6 +21,12 @@ The deployed pages are the Stitch reference implementations for the All Departme
 Department Detail, and Department Admin screens. Department Detail is a reusable
 template driven by URL hash routes.
 
+## Responsive and navigation
+
+The Stitch pages include responsive overrides for phone, tablet, desktop, and large
+TV/ultrawide layouts. Daily Tips and Assignments are dedicated pages in the same visual
+system.
+
 ## Authentication status
 
 Authentication is intentionally not part of the current design pass. The Firebase
